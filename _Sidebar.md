@@ -1,13 +1,13 @@
 - 🇺🇸 [[English version|Home]]
   - [[Installing]]
-  - [[Documentation]] 
+  - **Documentation**: 
     - [[Natives|Natives 🇺🇸]]
     - [[Events|Events 🇺🇸]]
     - [[Item Flags|Item Flags 🇺🇸]]
 
 - 🇷🇺 [[Русская версия]]
   - [[Установка]]
-  - [[Документация]] 
+  - **Документация**:
     - [[Natives|Natives 🇷🇺]]
     - [[Events|Events 🇷🇺]]
     - [[Item Flags|Item Flags 🇷🇺]]
