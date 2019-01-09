@@ -1,5 +1,5 @@
 - ![](https://i.imgur.com/lmrcBVt.png) [[English version|Home]]
-  - [[Instalation]]
+  - [[Installing]]
   - [[Documentation]] 
 
 - ![](https://i.imgur.com/vfiBfC0.png) [[Русская версия]]
