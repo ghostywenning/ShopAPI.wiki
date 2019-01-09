@@ -1,8 +1,13 @@
-- ![](https://i.imgur.com/lmrcBVt.png) [[English version|Home]]
+- 🇺🇸 [[English version|Home]]
   - [[Installing]]
   - [[Documentation]] 
-   - Creating item
+    - [[Natives|Natives 🇺🇸]]
+    - [[Events|Events 🇺🇸]]
+    - [[Item Flags|Item Flags 🇺🇸]]
 
-- ![](https://i.imgur.com/vfiBfC0.png) [[Русская версия]]
+- 🇷🇺 [[Русская версия]]
   - [[Установка]]
   - [[Документация]] 
+    - [[Natives|Natives 🇷🇺]]
+    - [[Events|Events 🇷🇺]]
+    - [[Item Flags|Item Flags 🇷🇺]]
