@@ -1,4 +1,4 @@
-- ![](https://i.imgur.com/lmrcBVt.png) [[English version]]
+- ![](https://i.imgur.com/lmrcBVt.png) [[English version|Home]]
   - [[Установка]]
   - [[Документация]] 
 
