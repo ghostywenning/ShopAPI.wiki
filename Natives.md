@@ -24,8 +24,6 @@ The function registers a call to the specified function during the triggering of
 ### ShopRegisterEvent::return
 > Returns a event handle. Use ShopDisableEvent/ShopEnableEvent to toggle the forward
 
- [ ⬆️  ](#Events)
-
 ## ShopRegisterEventFromItem
 Registers an event for single item
 
@@ -38,8 +36,6 @@ Registers an event for single item
 ### ShopRegisterEventFromItem::return
 > Returns a event handle. Use ShopDisableEvent/ShopEnableEvent to toggle the forward
 
- [ ⬆️  ](#Events)
-
 ## ShopEnableEvent
 Enable calling a function when an event is triggered
 
@@ -50,8 +46,6 @@ Enable calling a function when an event is triggered
 ### ShopEnableEvent::return
 > true or false
 
- [ ⬆️  ](#Events)
-
 ## ShopDisableEvent
 Disable calling a function when an event is triggered
 
@@ -61,8 +55,6 @@ Disable calling a function when an event is triggered
 
 ### ShopDisableEvent::return
 > true or false
-
- [ ⬆️  ](#Events)
 
 ## ShopPushItem
 Creating a new item
@@ -80,16 +72,12 @@ Creating a new item
 ### ShopPushItem::return
 > Index of the new item
 
- [ ⬆️  ](#Items)
-
 ## ShopDestroyItem
 Delete item
 
 | Parameter           | Description                                  |
 | ------------------- | -------------------------------------------- |
 | **item**            | Item id                                      |
-
- [ ⬆️  ](#Items)
 
 ## ShopGetItemInfo
 Retrieves info about a item
@@ -107,8 +95,6 @@ Retrieves info about a item
 ### ShopGetItemInfo::return
 > Item exists (true/false)
 
- [ ⬆️  ](#Items)
-
 ## ShopGetItemFlags
 Get item flags
 
@@ -120,8 +106,6 @@ Get item flags
 ### ShopGetItemInfo::return
 > Item flags or always IF_None flag
 
- [ ⬆️  ](#Items)
-
 ## ShopFindItemByKey
 Find item by string key
 
@@ -131,5 +115,3 @@ Find item by string key
 
 ### ShopFindItemByKey::return
 > Item id
-
- [ ⬆️  ](#Items)
