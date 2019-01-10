@@ -1,11 +1,11 @@
-- 🇺🇸 [[English version|Home]]
+- ![US](https://i.imgur.com/lmrcBVt.png) [[English version|Home]]
   - [[Installing]]
   - Documentation
-    - [[Natives|Natives 🇺🇸]]
+    - [[Natives|Natives ![US](https://i.imgur.com/lmrcBVt.png)]]
     - [[Events|Events 🇺🇸]]
     - [[Item Flags|Item Flags 🇺🇸]]
 
-- 🇷🇺 [[Русская версия]]
+- ![RU](https://i.imgur.com/vfiBfC0.png) [[Русская версия]]
   - [[Установка]]
   - Документация
     - [[Natives|Natives 🇷🇺]]
