@@ -19,7 +19,7 @@ The function registers a call to the specified function during the triggering of
 | ------------------- | -------------------------------------------- |
 | **func**                | The function to hook (see [Events](https://github.com/KaidoRen/ShopAPI/wiki/Events))     |
 | **handle**              | The forward to call                          |
-| **this** <br> _optional_  | Only for items created by the current plugin |
+| **this** <br> _optional (true)_  | Only for items created by the current plugin |
 
 ### ShopRegisterEvent::return
 > Returns a event handle. Use ShopDisableEvent/ShopEnableEvent to toggle the forward
