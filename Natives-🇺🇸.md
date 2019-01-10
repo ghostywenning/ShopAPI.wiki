@@ -17,7 +17,7 @@ The function registers a call to the specified function during the triggering of
 
 | Parameter           | Description                                  |
 | ------------------- | -------------------------------------------- |
-| **func**                | The function to hook (see [[Events 🇺🇸]])     |
+| **func**                | The function to hook (see [[Events|Events 🇺🇸]])     |
 | **handle**              | The forward to call                          |
 | **this** <br> _optional_  | Only for items created by the current plugin |
 
