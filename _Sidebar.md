@@ -1,13 +1,13 @@
 - ![US](https://i.imgur.com/lmrcBVt.png) [[English version|Home]]
   - [[Installing]]
   - Documentation
-    - [[Natives|Natives 🇺🇸]]
-    - [[Events|Events 🇺🇸]]
-    - [[Item Flags|Item Flags 🇺🇸]]
+    - [[Natives]]
+    - [[Events]]
+    - [[Item flags]]
 
 - ![RU](https://i.imgur.com/vfiBfC0.png) [[Русская версия]]
   - [[Установка]]
   - Документация
-    - [[Natives|Natives 🇷🇺]]
-    - [[Events|Events 🇷🇺]]
-    - [[Item Flags|Item Flags 🇷🇺]]
+    - [[Нативы]]
+    - [[События]]
+    - [[Флаги предметов]]
