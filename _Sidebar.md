@@ -1,7 +1,7 @@
 - ![US](https://i.imgur.com/lmrcBVt.png) [[English version|Home]]
   - [[Installing]]
   - Documentation
-    - [[Natives|Natives ![US](https://i.imgur.com/lmrcBVt.png)]]
+    - [[Natives|Natives 🇺🇸]]
     - [[Events|Events 🇺🇸]]
     - [[Item Flags|Item Flags 🇺🇸]]
 
