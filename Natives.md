@@ -63,11 +63,11 @@ Creating a new item
 | ------------------- | -------------------------------------------- |
 | **name**            | Item name                                    |
 | **cost**            | Item cost                                    |
-| **access**          | Item access                                  |
-| **flags**           | Item flags                                   |
-| **discounts**       | Enable discounts for this item               |
-| **inventory**       | Save item in inventory                       |
-| **strkey**          | Unique key to search for the item            |
+| **access** <br> _optional (ADMIN_USER)_          | Item access                                  |
+| **flags** <br> _optional (IF_None)_           | Item flags                                   |
+| **discounts** <br> _optional (true)_       | Enable discounts for this item               |
+| **inventory** <br> _optional (false)_       | Save item in inventory                       |
+| **strkey** <br> _optional ("")_          | Unique key to search for the item            |
 
 ### ShopPushItem::return
 > Index of the new item
@@ -85,11 +85,12 @@ Retrieves info about a item
 | Parameter           | Description                                  |
 | ------------------- | -------------------------------------------- |
 | **item**            | Item id                                      |
-| **cost**            | Item cost buffer                             |
-| **name**            | Item name buffer                             |
-| **namelen**         | Item name buffer len                         |
-| **strkey**          | Item string key buffer                       |
-| **keylen**          | Item string key buffer len                   |
+| **name** <br> _optional_            | Item name buffer                             |
+| **namelen** <br> _optional_         | Item name buffer len                         |
+| **cost** <br> _optional_            | Variable to store cost to                    |
+| **access** <br> _optional_          | Variable to store access flags to            |
+| **strkey** <br> _optional_          | Item strkey buffer                           |
+| **keylen** <br> _optional_          | Item strkey buffer len                       |
 
 ### ShopGetItemInfo::return
 > Item exists (true/false)
