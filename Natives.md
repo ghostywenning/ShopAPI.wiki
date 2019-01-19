@@ -63,7 +63,7 @@ Creating a new item
 | ------------------- | -------------------------------------------- |
 | **name**            | Item name                                    |
 | **cost**            | Item cost                                    |
-| **access** <br> _optional (ADMIN_USER)_          | Item access                                  |
+| **access** <br> _optional (ADMIN_ALL)_          | Item access                                  |
 | **flags** <br> _optional (IF_None)_           | Item flags                                   |
 | **discounts** <br> _optional (true)_       | Enable discounts for this item               |
 | **inventory** <br> _optional (false)_       | Save item in inventory                       |
