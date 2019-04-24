@@ -3,11 +3,11 @@
   - Documentation
     - [[Natives]]
     - [[Events]]
-    - [[Item flags]]
+    - [[Visiblity flags]]
 
 - ![RU](https://i.imgur.com/vfiBfC0.png) [[Русская версия]]
   - [[Установка]]
   - Документация
     - [[Нативы]]
     - [[События]]
-    - [[Флаги предметов]]
+    - [[Флаги видимости]]
