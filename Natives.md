@@ -155,5 +155,5 @@ Returns a custom item data
 | ------------------- | -------------------------------------------- |
 | **item**            | Item id                                      |
 
-### ShopGetItemsCount::return
+### ShopGetItemCustomData::return
 > Custom data (int)
