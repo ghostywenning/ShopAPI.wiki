@@ -9,6 +9,8 @@
 * [ShopDestroyItem](#ShopDestroyItem)
 * [ShopGetItemInfo](#ShopGetItemInfo)
 * [ShopGetItemFlags](#ShopGetItemFlags)
+* [ShopGetItemsCount](#ShopGetItemsCount)
+* [ShopGetItemCustomData](#ShopGetItemCustomData)
 
 ***
 
@@ -24,6 +26,8 @@ The function registers a call to the specified function during the triggering of
 ### ShopRegisterEvent::return
 > Returns a event handle. Use ShopDisableEvent/ShopEnableEvent to toggle the forward
 
+***
+
 ## ShopRegisterEventFromItem
 Registers an event for single item
 
@@ -36,6 +40,8 @@ Registers an event for single item
 ### ShopRegisterEventFromItem::return
 > Returns a event handle. Use ShopDisableEvent/ShopEnableEvent to toggle the forward
 
+***
+
 ## ShopEnableEvent
 Enable calling a function when an event is triggered
 
@@ -46,6 +52,8 @@ Enable calling a function when an event is triggered
 ### ShopEnableEvent::return
 > true or false
 
+***
+
 ## ShopDisableEvent
 Disable calling a function when an event is triggered
 
@@ -55,6 +63,8 @@ Disable calling a function when an event is triggered
 
 ### ShopDisableEvent::return
 > true or false
+
+***
 
 ## ShopPushItem
 Creating a new item
@@ -68,9 +78,13 @@ Creating a new item
 | **discounts** <br> _optional (true)_       | Enable discounts for this item               |
 | **inventory** <br> _optional (false)_       | Save item in inventory                       |
 | **strkey** <br> _optional ("")_          | Unique key to search for the item            |
+| **cmd** <br> _optional ("")_          | Command for purchase of this item            |
+| **data** <br> _optional ("")_          | Custom data            |
 
 ### ShopPushItem::return
 > Index of the new item
+
+***
 
 ## ShopDestroyItem
 Delete item
@@ -78,6 +92,8 @@ Delete item
 | Parameter           | Description                                  |
 | ------------------- | -------------------------------------------- |
 | **item**            | Item id                                      |
+
+***
 
 ## ShopGetItemInfo
 Retrieves info about a item
@@ -91,9 +107,13 @@ Retrieves info about a item
 | **access** <br> _optional_          | Variable to store access flags to            |
 | **strkey** <br> _optional_          | Item strkey buffer                           |
 | **keylen** <br> _optional_          | Item strkey buffer len                       |
+| **cmd** <br> _optional_             | Item cmd buffer                              |
+| **cmdlen** <br> _optional_          | Item cmd buffer len                          |
 
 ### ShopGetItemInfo::return
 > Item exists (true/false)
+
+***
 
 ## ShopGetItemFlags
 Get item flags
@@ -106,6 +126,8 @@ Get item flags
 ### ShopGetItemInfo::return
 > Item flags or always IF_None flag
 
+***
+
 ## ShopFindItemByKey
 Find item by string key
 
@@ -115,3 +137,23 @@ Find item by string key
 
 ### ShopFindItemByKey::return
 > Item id
+
+***
+
+## ShopGetItemsCount
+Returns a items count
+
+### ShopGetItemsCount::return
+> Size of array with items
+
+***
+
+## ShopGetItemCustomData
+Returns a custom item data
+
+| Parameter           | Description                                  |
+| ------------------- | -------------------------------------------- |
+| **item**            | Item id                                      |
+
+### ShopGetItemsCount::return
+> Custom data (int)
