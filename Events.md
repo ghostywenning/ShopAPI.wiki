@@ -1,5 +1,5 @@
 ### Shop_OpenMenu
-| Parameters           | Description                            |
+| Parameter           | Description                            |
 | --------------------| ---------------------------------------|
 | (const _player_)    | Called when the shop menu is opened    |
 
@@ -7,21 +7,21 @@
 ***
 
 ### Shop_AddItemToMenu
-| Parameters                                  | Description                               |
+| Parameter                                  | Description                               |
 | -------------------------------------------| ------------------------------------------|
 | (const _player_, const ShopItem: _item_)   | Called before adding an items to the menu |
 
 ***
 
 ### Shop_ItemEnablePressing
-| Parameters                                  | Description                               |
+| Parameter                                  | Description                               |
 | -------------------------------------------| ------------------------------------------|
 | (const _player_, const ShopItem: _item_)   | Called before enable pressing for item    |
 
 ***
 
 ### Shop_ItemBuy
-| Parameters                                                        | Description                               |
+| Parameter                                                        | Description                               |
 | -----------------------------------------------------------------| ------------------------------------------|
 | (const _player_, const ShopItem: _item_, BuyState: _buyState_)   | Called when buying any item               |
 
